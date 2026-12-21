@@ -26,6 +26,7 @@ jobs:
       - name: Generate skyline SVGs
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_skyline.py
 
       - name: Commit and push updated SVGs

@@ -7,6 +7,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -18,8 +19,97 @@ MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "No
 WEEKS = 53
 
 
+def fetch_contributions_graphql(username: str, token: str) -> list[tuple[dt.date, int]]:
+    """Fetch last year of daily contributions via GitHub GraphQL API."""
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    body = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=body,
+        headers={
+            "Authorization": f"bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "skyline-svg-generator",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        payload = json.loads(resp.read().decode("utf-8"))
+    weeks = (
+        payload.get("data", {})
+        .get("user", {})
+        .get("contributionsCollection", {})
+        .get("contributionCalendar", {})
+        .get("weeks", [])
+    )
+    result: list[tuple[dt.date, int]] = []
+    for w in weeks:
+        for day in w.get("contributionDays", []):
+            result.append((dt.date.fromisoformat(day["date"]), int(day["contributionCount"])))
+    result.sort(key=lambda x: x[0])
+    return result
+
+
+def fetch_contributions_html(username: str) -> list[tuple[dt.date, int]]:
+    """Fetch live daily contributions directly from github.com/users/<username>/contributions."""
+    url = f"https://github.com/users/{username}/contributions"
+    req = urllib.request.Request(url, headers={"User-Agent": "skyline-svg-generator"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        html = resp.read().decode("utf-8", "ignore")
+
+    id_to_date: dict[str, dt.date] = {}
+    for m in re.finditer(r"<td\b[^>]*>", html):
+        tag = m.group(0)
+        d_m = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
+        id_m = re.search(r'id="(contribution-day-component-[^"]+)"', tag)
+        if d_m and id_m:
+            id_to_date[id_m.group(1)] = dt.date.fromisoformat(d_m.group(1))
+
+    result: list[tuple[dt.date, int]] = []
+    for cid, txt in re.findall(r'for="(contribution-day-component-[^"]+)"[^>]*>([^<]+)</tool-tip>', html):
+        if cid not in id_to_date:
+            continue
+        cnt_m = re.match(r"(\d+|No)\s+contribution", txt.strip())
+        if cnt_m:
+            cnt = 0 if cnt_m.group(1) == "No" else int(cnt_m.group(1))
+            result.append((id_to_date[cid], cnt))
+
+    result.sort(key=lambda x: x[0])
+    return result
+
+
 def fetch_contributions(username: str) -> list[tuple[dt.date, int]]:
-    """Fetch last ~year of daily contributions from public jogruber API."""
+    """Fetch live daily contributions (GraphQL with token, otherwise live GitHub HTML, fallback jogruber)."""
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if token:
+        try:
+            res = fetch_contributions_graphql(username, token)
+            if res:
+                return res
+        except Exception:
+            pass
+
+    try:
+        res = fetch_contributions_html(username)
+        if res:
+            return res
+    except Exception:
+        pass
+
     url = f"https://github-contributions-api.jogruber.de/v4/{username}?y=last"
     req = urllib.request.Request(url, headers={"User-Agent": "skyline-svg-generator"})
     with urllib.request.urlopen(req, timeout=20) as resp:
