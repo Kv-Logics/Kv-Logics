@@ -123,6 +123,7 @@ def render_svg(
         ground_col = "#161b22"
         shadow_col = "rgba(0,0,0,0.45)"
         palette = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+        accent_col = "#39d353"
         roof_edge = "rgba(255,255,255,0.28)"
     else:
         bg = "#ffffff"
@@ -135,6 +136,7 @@ def render_svg(
         ground_col = "#f2f3f5"
         shadow_col = "rgba(0,0,0,0.12)"
         palette = ["#ebedf0", "#b7e4c4", "#6fcf8c", "#2fb35a", "#16803c"]
+        accent_col = "#16803c"
         roof_edge = "rgba(255,255,255,0.55)"
 
     W, H = 960, 460
@@ -187,9 +189,9 @@ def render_svg(
         "</defs>",
         f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="22" fill="{bg}" stroke="{card_border}" />',
         # Header
-        f'<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="{title_col}">Contributions Skyline</text>',
-        f'<text x="32" y="61" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="13" fill="{muted_col}">',
-        f'  <tspan font-weight="600" fill="{title_col}">{total:,}</tspan> contributions in the last year · @{USERNAME}',
+        f'<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="{title_col}">Contributions</text>',
+        f'<text x="32" y="63" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="14" fill="{muted_col}">',
+        f'  <tspan font-size="16" font-weight="700" fill="{accent_col}">{total:,}</tspan> <tspan font-weight="600" fill="{title_col}">total contributions</tspan> in the last year · @{USERNAME}',
         "</text>",
     ]
 

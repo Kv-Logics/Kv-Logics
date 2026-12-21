@@ -5,9 +5,9 @@
   </filter>
 </defs>
 <rect x="0.5" y="0.5" width="959" height="459" rx="22" fill="#ffffff" stroke="#e5e7eb" />
-<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#1d1d1f">Contributions Skyline</text>
-<text x="32" y="61" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="13" fill="#6e6e73">
-  <tspan font-weight="600" fill="#1d1d1f">1,817</tspan> contributions in the last year · @Kv-Logics
+<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#1d1d1f">Contributions</text>
+<text x="32" y="63" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="14" fill="#6e6e73">
+  <tspan font-size="16" font-weight="700" fill="#16803c">1,817</tspan> <tspan font-weight="600" fill="#1d1d1f">total contributions</tspan> in the last year · @Kv-Logics
 </text>
 <polygon points="35.9,285.0 904.7,151.7 936.1,229.2 67.3,362.6" fill="#f2f3f5" filter="url(#groundShadow)" opacity="0.85" />
 <g>

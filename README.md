@@ -305,7 +305,7 @@ Production-grade Spring Boot microservices integrated with AWS Bedrock & PGVecto
 
 ---
 
-## `> contributions --skyline`
+## `> contributions`
 
 <div align="center">
 
