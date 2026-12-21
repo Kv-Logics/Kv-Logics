@@ -304,6 +304,20 @@ Production-grade Spring Boot microservices integrated with AWS Bedrock & PGVecto
 
 ---
 
+## `> contributions --skyline`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-skyline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-skyline.svg" />
+  <img alt="Kv-Logics 3D Contribution Skyline" src="assets/contribution-skyline.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
 ## `> environment`
 
 <div align="center">
