@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝      ╚═══╝  ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝
 ```
 
-### `Forward Deployed Engineer` · `Backend Engineer` · `Enterprise AI Architect` · `Cloud-Native SDE`
+### `Forward Deployed Engineer` · `Cloud Architect` · `Backend Engineer` · `Enterprise AI Architect`
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=500&color=00D4AA&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+Scalable+Backend+Systems+%2B+Intelligent+AI+Applications;Spring+AI+%7C+RAG+%7C+Agentic+Systems+%7C+Cloud-Native+Architecture)](https://git.io/typing-svg)
 
@@ -27,7 +27,7 @@
 
 ```yaml
 name:      Keerthi Vasan
-role:      Forward Deployed Engineer @ ClickField AI · Backend Architect · Enterprise AI
+role:      Forward Deployed Engineer & Cloud Architect @ ClickField AI · Enterprise AI
 education: CCE @ Amrita Vishwa Vidyapeetham
 location:  Tamil Nadu, India
 
@@ -277,7 +277,7 @@ Production-grade Spring Boot microservices integrated with AWS Bedrock & PGVecto
 
 | Year | Role / Milestone | Domain & Technical Impact |
 | :---: | :--- | :--- |
-| `2026` | ✦ **Forward Deployed Engineer @ ClickField AI** | Current role (past 2 months) — enterprise AI deployment & production engineering |
+| `2026` | ✦ **Forward Deployed Engineer @ ClickField AI** | Current role (past 2 months) — Cloud Architect managing AWS, cloud infra & production deployments |
 | `2026` | ✦ **AI Engineer Intern @ Sparks AI** | Multi-tenant CommandOS platform, PostgreSQL RLS, OAuth2 PKCE & 429 Vitest tests |
 | `2026` | ✦ **DevOps Lead @ NIT Trichy** | RHEL 9 server infrastructure, systemd services & deployment |
 | `2026` | ✦ **Google Certified GKE Architect** | Enterprise Kubernetes workloads, Helm & cluster architecture |
