@@ -7,7 +7,7 @@
 <rect x="0.5" y="0.5" width="959" height="459" rx="22" fill="#ffffff" stroke="#e5e7eb" />
 <text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#1d1d1f">Contributions</text>
 <text x="32" y="63" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="14" fill="#6e6e73">
-  <tspan font-size="16" font-weight="700" fill="#16803c">1,825</tspan> <tspan font-weight="600" fill="#1d1d1f">total contributions</tspan> in the last year · @Kv-Logics
+  <tspan font-size="16" font-weight="700" fill="#16803c">1,826</tspan> <tspan font-weight="600" fill="#1d1d1f">total contributions</tspan> in the last year · @Kv-Logics
 </text>
 <polygon points="35.9,285.0 904.7,151.7 936.1,229.2 67.3,362.6" fill="#f2f3f5" filter="url(#groundShadow)" opacity="0.85" />
 <g>
@@ -31,10 +31,10 @@
 <polygon points="837.2,157.2 824.3,159.2 824.3,177.7 837.2,175.8" fill="rgb(13,73,34)" />
 <polygon points="821.1,151.3 834.0,149.3 837.2,157.2 824.3,159.2" fill="rgb(41,138,76)" />
 <polyline points="824.3,159.2 821.1,151.3 834.0,149.3" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
-<polygon points="892.9,161.1 889.7,153.2 889.7,169.8 892.9,177.8" fill="rgb(18,106,50)" />
-<polygon points="905.9,159.2 892.9,161.1 892.9,177.8 905.9,175.8" fill="rgb(13,73,34)" />
-<polygon points="889.7,153.2 902.6,151.2 905.9,159.2 892.9,161.1" fill="rgb(41,138,76)" />
-<polyline points="892.9,161.1 889.7,153.2 902.6,151.2" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
+<polygon points="892.9,160.5 889.7,152.5 889.7,169.8 892.9,177.8" fill="rgb(18,106,50)" />
+<polygon points="905.9,158.5 892.9,160.5 892.9,177.8 905.9,175.8" fill="rgb(13,73,34)" />
+<polygon points="889.7,152.5 902.6,150.6 905.9,158.5 892.9,160.5" fill="rgb(41,138,76)" />
+<polyline points="892.9,160.5 889.7,152.5 902.6,150.6" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
 <polygon points="808.2,171.8 805.0,163.9 805.0,172.3 808.2,180.2" fill="rgb(39,148,75)" />
 <polygon points="821.1,169.9 808.2,171.8 808.2,180.2 821.1,178.2" fill="rgb(27,102,51)" />
 <polygon points="805.0,163.9 817.9,161.9 821.1,169.9 808.2,171.8" fill="rgb(64,185,103)" />
