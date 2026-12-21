@@ -341,10 +341,8 @@ Production-grade Spring Boot microservices integrated with AWS Bedrock & PGVecto
 <br/>
 
 [![Forward Deployed Engineer](https://img.shields.io/badge/Role-Forward_Deployed_Engineer-1e293b?style=for-the-badge&logo=rocket&logoColor=00D4AA)](https://github.com/Kv-Logics)
-[![Backend Engineering](https://img.shields.io/badge/Role-Backend_Engineering-1e293b?style=for-the-badge&logo=spring&logoColor=6DB33F)](https://github.com/Kv-Logics)
-[![Enterprise AI Engineering](https://img.shields.io/badge/Role-Enterprise_AI-1e293b?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Kv-Logics)
-[![Software Development Engineer](https://img.shields.io/badge/Role-SDE-1e293b?style=for-the-badge&logo=google&logoColor=4285F4)](https://github.com/Kv-Logics)
-[![Cloud Native Engineering](https://img.shields.io/badge/Role-Cloud_Native-1e293b?style=for-the-badge&logo=kubernetes&logoColor=326CE5)](https://github.com/Kv-Logics)
+[![AI Engineer](https://img.shields.io/badge/Role-AI_Engineer-1e293b?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Kv-Logics)
+[![Cloud Architect](https://img.shields.io/badge/Role-Cloud_Architect-1e293b?style=for-the-badge&logo=amazonaws&logoColor=FF9900)](https://github.com/Kv-Logics)
 
 <br/><br/>
 
