@@ -1283,20 +1283,23 @@
 <text x="739.9" y="265.7" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#6e6e73" opacity="0.8">Oct</text>
 <text x="804.5" y="255.8" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#6e6e73" opacity="0.8">Nov</text>
 <text x="885.2" y="243.4" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#6e6e73" opacity="0.8">Dec</text>
-<rect x="32" y="414" width="216" height="30" rx="15" fill="#f5f5f7" stroke="#e5e7eb" />
-<circle cx="48" cy="429" r="4" fill="#ff9f0a" />
-<text x="60" y="433" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Current streak <tspan font-weight="600" fill="#1d1d1f">13 days</tspan></text>
-<rect x="258" y="414" width="216" height="30" rx="15" fill="#f5f5f7" stroke="#e5e7eb" />
-<circle cx="274" cy="429" r="4" fill="#ffcc00" />
-<text x="286" y="433" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Longest streak <tspan font-weight="600" fill="#1d1d1f">19 days</tspan></text>
-<rect x="484" y="414" width="237" height="30" rx="15" fill="#f5f5f7" stroke="#e5e7eb" />
-<circle cx="500" cy="429" r="4" fill="#30d158" />
-<text x="512" y="433" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Busiest day <tspan font-weight="600" fill="#1d1d1f">95 on Sep 21</tspan></text>
-<text x="804" y="433" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11.5" fill="#6e6e73">Less</text>
-<rect x="836" y="424" width="11" height="11" rx="3" fill="#ebedf0" />
-<rect x="850" y="424" width="11" height="11" rx="3" fill="#b7e4c4" />
-<rect x="864" y="424" width="11" height="11" rx="3" fill="#6fcf8c" />
-<rect x="878" y="424" width="11" height="11" rx="3" fill="#2fb35a" />
-<rect x="892" y="424" width="11" height="11" rx="3" fill="#16803c" />
-<text x="910" y="433" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11.5" fill="#6e6e73">More</text>
+<rect x="32" y="412" width="191" height="32" rx="16" fill="#f5f5f7" stroke="#e5e7eb" />
+<circle cx="48" cy="428.0" r="10" fill="#ffffff" />
+<g transform="translate(42.5,422.5) scale(0.04297)"><path d="M173.79 51.48a221.3 221.3 0 0 0-41.67-34.34a8 8 0 0 0-8.24 0a221.3 221.3 0 0 0-41.67 34.34C54.59 80.48 40 112.47 40 144a88 88 0 0 0 176 0c0-31.53-14.59-63.52-42.21-92.52M96 184c0-27.67 22.53-47.28 32-54.3c9.48 7 32 26.63 32 54.3a32 32 0 0 1-64 0" fill="#ff9f0a" /></g>
+<text x="64" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Current streak <tspan font-weight="600" fill="#1d1d1f">13 days</tspan></text>
+<rect x="233" y="412" width="191" height="32" rx="16" fill="#f5f5f7" stroke="#e5e7eb" />
+<circle cx="249" cy="428.0" r="10" fill="#ffffff" />
+<g transform="translate(243.5,422.5) scale(0.04297)"><path d="M232 64h-24V48a8 8 0 0 0-8-8H56a8 8 0 0 0-8 8v16H24A16 16 0 0 0 8 80v16a40 40 0 0 0 40 40h3.65A80.13 80.13 0 0 0 120 191.61V216H96a8 8 0 0 0 0 16h64a8 8 0 0 0 0-16h-24v-24.42c31.94-3.23 58.44-25.64 68.08-55.58H208a40 40 0 0 0 40-40V80a16 16 0 0 0-16-16M48 120a24 24 0 0 1-24-24V80h24v32q0 4 .39 8Zm184-24a24 24 0 0 1-24 24h-.5a82 82 0 0 0 .5-8.9V80h24Z" fill="#ffcc00" /></g>
+<text x="265" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Longest streak <tspan font-weight="600" fill="#1d1d1f">19 days</tspan></text>
+<rect x="434" y="412" width="206" height="32" rx="16" fill="#f5f5f7" stroke="#e5e7eb" />
+<circle cx="450" cy="428.0" r="10" fill="#ffffff" />
+<g transform="translate(444.5,422.5) scale(0.04297)"><path d="M240 128a15.79 15.79 0 0 1-10.5 15l-63.44 23.07L143 229.5a16 16 0 0 1-30 0l-23.06-63.44L26.5 143a16 16 0 0 1 0-30l63.44-23.06L113 26.5a16 16 0 0 1 30 0l23.07 63.44L229.5 113a15.79 15.79 0 0 1 10.5 15" fill="#30d158" /></g>
+<text x="466" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#6e6e73">Busiest day <tspan font-weight="600" fill="#1d1d1f">95 on Sep 21</tspan></text>
+<text x="800" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11.5" fill="#6e6e73">Less</text>
+<rect x="832" y="422.5" width="11" height="11" rx="3" fill="#ebedf0" />
+<rect x="846" y="422.5" width="11" height="11" rx="3" fill="#b7e4c4" />
+<rect x="860" y="422.5" width="11" height="11" rx="3" fill="#6fcf8c" />
+<rect x="874" y="422.5" width="11" height="11" rx="3" fill="#2fb35a" />
+<rect x="888" y="422.5" width="11" height="11" rx="3" fill="#16803c" />
+<text x="907" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11.5" fill="#6e6e73">More</text>
 </svg>

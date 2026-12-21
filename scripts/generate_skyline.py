@@ -251,37 +251,50 @@ def render_svg(
             f'font-size="11" fill="{muted_col}" opacity="0.8">{MON[m]}</text>'
         )
 
-    # Bottom stat chips
+    # Bottom stat chips (tight width + circular icon badges matching ContributionSkyline)
     best_str = f"{best_cell['v']} on {MON[best_cell['date'].month - 1]} {best_cell['date'].day}"
+    icon_paths = {
+        "flame": "M173.79 51.48a221.3 221.3 0 0 0-41.67-34.34a8 8 0 0 0-8.24 0a221.3 221.3 0 0 0-41.67 34.34C54.59 80.48 40 112.47 40 144a88 88 0 0 0 176 0c0-31.53-14.59-63.52-42.21-92.52M96 184c0-27.67 22.53-47.28 32-54.3c9.48 7 32 26.63 32 54.3a32 32 0 0 1-64 0",
+        "trophy": "M232 64h-24V48a8 8 0 0 0-8-8H56a8 8 0 0 0-8 8v16H24A16 16 0 0 0 8 80v16a40 40 0 0 0 40 40h3.65A80.13 80.13 0 0 0 120 191.61V216H96a8 8 0 0 0 0 16h64a8 8 0 0 0 0-16h-24v-24.42c31.94-3.23 58.44-25.64 68.08-55.58H208a40 40 0 0 0 40-40V80a16 16 0 0 0-16-16M48 120a24 24 0 0 1-24-24V80h24v32q0 4 .39 8Zm184-24a24 24 0 0 1-24 24h-.5a82 82 0 0 0 .5-8.9V80h24Z",
+        "star": "M240 128a15.79 15.79 0 0 1-10.5 15l-63.44 23.07L143 229.5a16 16 0 0 1-30 0l-23.06-63.44L26.5 143a16 16 0 0 1 0-30l63.44-23.06L113 26.5a16 16 0 0 1 30 0l23.07 63.44L229.5 113a15.79 15.79 0 0 1 10.5 15",
+    }
+    icon_bg = "rgba(255,255,255,0.08)" if dark else "#ffffff"
     chips = [
-        ("Current streak", f"{current} days", "#ff9f0a"),
-        ("Longest streak", f"{longest} days", "#ffcc00"),
-        ("Busiest day", best_str, "#30d158"),
+        ("flame", "Current streak", f"{current} days", "#ff9f0a"),
+        ("trophy", "Longest streak", f"{longest} days", "#ffcc00"),
+        ("star", "Busiest day", best_str, "#30d158"),
     ]
     cx = 32
-    cy = H - 46
-    for label, val, dot in chips:
-        w = 132 + len(val) * 6 + len(label) * 3
+    cy = H - 48
+    chip_h = 32
+    for icon_key, label, val, col in chips:
+        # Tight character-width estimate for 12px system font
+        text_w = round((len(label) * 6.4) + 5 + (len(val) * 6.9))
+        w = 34 + text_w + 14
         parts.append(
-            f'<rect x="{cx}" y="{cy}" width="{w}" height="30" rx="15" fill="{chip_bg}" stroke="{chip_border}" />'
+            f'<rect x="{cx}" y="{cy}" width="{w}" height="{chip_h}" rx="16" fill="{chip_bg}" stroke="{chip_border}" />'
         )
-        parts.append(f'<circle cx="{cx + 16}" cy="{cy + 15}" r="4" fill="{dot}" />')
+        parts.append(f'<circle cx="{cx + 16}" cy="{cy + chip_h / 2}" r="10" fill="{icon_bg}" />')
         parts.append(
-            f'<text x="{cx + 28}" y="{cy + 19}" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" '
+            f'<g transform="translate({cx + 10.5:.1f},{cy + 10.5:.1f}) scale({11 / 256:.5f})">'
+            f'<path d="{icon_paths[icon_key]}" fill="{col}" /></g>'
+        )
+        parts.append(
+            f'<text x="{cx + 32}" y="{cy + 20.5}" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" '
             f'font-size="12" fill="{muted_col}">{label} <tspan font-weight="600" fill="{chip_text}">{val}</tspan></text>'
         )
         cx += w + 10
 
-    # Legend on the right
-    lx = W - 156
-    ly = cy + 19
+    # Legend on the right, vertically aligned with the chips
+    lx = W - 160
+    ly = cy + 20.5
     parts.append(
         f'<text x="{lx}" y="{ly}" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="11.5" fill="{muted_col}">Less</text>'
     )
     for idx, col in enumerate(palette):
-        parts.append(f'<rect x="{lx + 32 + idx * 14}" y="{cy + 10}" width="11" height="11" rx="3" fill="{col}" />')
+        parts.append(f'<rect x="{lx + 32 + idx * 14}" y="{cy + 10.5}" width="11" height="11" rx="3" fill="{col}" />')
     parts.append(
-        f'<text x="{lx + 32 + len(palette) * 14 + 4}" y="{ly}" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="11.5" fill="{muted_col}">More</text>'
+        f'<text x="{lx + 32 + len(palette) * 14 + 5}" y="{ly}" font-family="-apple-system,BlinkMacSystemFont,\'SF Pro Text\',system-ui,sans-serif" font-size="11.5" fill="{muted_col}">More</text>'
     )
 
     parts.append("</svg>")
