@@ -7,7 +7,7 @@
 <rect x="0.5" y="0.5" width="959" height="459" rx="22" fill="#ffffff" stroke="#e5e7eb" />
 <text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#1d1d1f">Contributions</text>
 <text x="32" y="63" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="14" fill="#6e6e73">
-  <tspan font-size="16" font-weight="700" fill="#16803c">1,926</tspan> <tspan font-weight="600" fill="#1d1d1f">total contributions</tspan> in the last year · @Kv-Logics
+  <tspan font-size="16" font-weight="700" fill="#16803c">1,935</tspan> <tspan font-weight="600" fill="#1d1d1f">total contributions</tspan> in the last year · @Kv-Logics
 </text>
 <polygon points="35.9,285.0 904.7,151.7 936.1,229.2 67.3,362.6" fill="#f2f3f5" filter="url(#groundShadow)" opacity="0.85" />
 <g>
@@ -176,10 +176,10 @@
 <polygon points="849.3,193.4 836.4,195.4 836.4,207.6 849.3,205.6" fill="rgb(27,102,51)" />
 <polygon points="833.2,187.4 846.1,185.4 849.3,193.4 836.4,195.4" fill="rgb(64,185,103)" />
 <polyline points="836.4,195.4 833.2,187.4 846.1,185.4" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
-<polygon points="905.0,201.1 901.8,193.2 901.8,199.6 905.0,207.6" fill="rgb(92,171,116)" />
-<polygon points="917.9,199.1 905.0,201.1 905.0,207.6 917.9,205.6" fill="rgb(63,118,80)" />
-<polygon points="901.8,193.2 914.7,191.2 917.9,199.1 905.0,201.1" fill="rgb(123,211,149)" />
-<polyline points="905.0,201.1 901.8,193.2 914.7,191.2" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
+<polygon points="905.0,195.4 901.8,187.5 901.8,199.6 905.0,207.6" fill="rgb(39,148,75)" />
+<polygon points="917.9,193.4 905.0,195.4 905.0,207.6 917.9,205.6" fill="rgb(27,102,51)" />
+<polygon points="901.8,187.5 914.7,185.5 917.9,193.4 905.0,195.4" fill="rgb(64,185,103)" />
+<polyline points="905.0,195.4 901.8,187.5 914.7,185.5" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="0.7" />
 <polygon points="614.4,209.2 611.2,201.2 611.2,202.0 614.4,210.0" fill="rgb(195,196,199)" />
 <polygon points="627.3,207.2 614.4,209.2 614.4,210.0 627.3,208.0" fill="rgb(134,135,137)" />
 <polygon points="611.2,201.2 624.1,199.2 627.3,207.2 614.4,209.2" fill="rgb(237,238,241)" />
