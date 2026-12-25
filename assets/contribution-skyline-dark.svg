@@ -7,7 +7,7 @@
 <rect x="0.5" y="0.5" width="959" height="459" rx="22" fill="#0d1117" stroke="#30363d" />
 <text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4" fill="#f0f6fc">Contributions</text>
 <text x="32" y="63" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="14" fill="#8b949e">
-  <tspan font-size="16" font-weight="700" fill="#39d353">1,935</tspan> <tspan font-weight="600" fill="#f0f6fc">total contributions</tspan> in the last year · @Kv-Logics
+  <tspan font-size="16" font-weight="700" fill="#39d353">1,953</tspan> <tspan font-weight="600" fill="#f0f6fc">total contributions</tspan> in the last year · @Kv-Logics
 </text>
 <polygon points="35.9,285.0 904.7,151.7 936.1,229.2 67.3,362.6" fill="#161b22" filter="url(#groundShadow)" opacity="0.85" />
 <g>
@@ -35,9 +35,9 @@
 <polygon points="905.9,142.0 892.9,144.0 892.9,177.8 905.9,175.8" fill="rgb(33,120,47)" />
 <polygon points="889.7,136.0 902.6,134.1 905.9,142.0 892.9,144.0" fill="rgb(73,215,97)" />
 <polyline points="892.9,144.0 889.7,136.0 902.6,134.1" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="808.2,171.8 805.0,163.9 805.0,172.3 808.2,180.2" fill="rgb(31,137,54)" />
-<polygon points="821.1,169.9 808.2,171.8 808.2,180.2 821.1,178.2" fill="rgb(22,95,37)" />
-<polygon points="805.0,163.9 817.9,161.9 821.1,169.9 808.2,171.8" fill="rgb(55,173,80)" />
+<polygon points="808.2,171.8 805.0,163.9 805.0,172.3 808.2,180.2" fill="rgb(0,90,41)" />
+<polygon points="821.1,169.9 808.2,171.8 808.2,180.2 821.1,178.2" fill="rgb(0,62,29)" />
+<polygon points="805.0,163.9 817.9,161.9 821.1,169.9 808.2,171.8" fill="rgb(20,121,66)" />
 <polyline points="808.2,171.8 805.0,163.9 817.9,161.9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="876.8,175.0 873.6,167.1 873.6,172.3 876.8,180.2" fill="rgb(12,56,34)" />
 <polygon points="889.7,173.1 876.8,175.0 876.8,180.2 889.7,178.3" fill="rgb(8,39,23)" />
@@ -131,9 +131,9 @@
 <polygon points="897.8,183.4 884.8,185.4 884.8,200.1 897.8,198.1" fill="rgb(33,120,47)" />
 <polygon points="881.6,177.4 894.5,175.5 897.8,183.4 884.8,185.4" fill="rgb(73,215,97)" />
 <polyline points="884.8,185.4 881.6,177.4 894.5,175.5" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="662.8,194.1 659.6,186.2 659.6,194.6 662.8,202.5" fill="rgb(31,137,54)" />
-<polygon points="675.8,192.2 662.8,194.1 662.8,202.5 675.8,200.5" fill="rgb(22,95,37)" />
-<polygon points="659.6,186.2 672.5,184.2 675.8,192.2 662.8,194.1" fill="rgb(55,173,80)" />
+<polygon points="662.8,194.1 659.6,186.2 659.6,194.6 662.8,202.5" fill="rgb(0,90,41)" />
+<polygon points="675.8,192.2 662.8,194.1 662.8,202.5 675.8,200.5" fill="rgb(0,62,29)" />
+<polygon points="659.6,186.2 672.5,184.2 675.8,192.2 662.8,194.1" fill="rgb(20,121,66)" />
 <polyline points="662.8,194.1 659.6,186.2 672.5,184.2" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="731.5,195.4 728.2,187.5 728.2,194.6 731.5,202.6" fill="rgb(0,90,41)" />
 <polygon points="744.4,193.5 731.5,195.4 731.5,202.6 744.4,200.6" fill="rgb(0,62,29)" />
@@ -165,9 +165,9 @@
 <polygon points="643.5,195.2 630.5,197.2 630.5,207.5 643.5,205.5" fill="rgb(22,95,37)" />
 <polygon points="627.3,189.2 640.2,187.3 643.5,195.2 630.5,197.2" fill="rgb(55,173,80)" />
 <polyline points="630.5,197.2 627.3,189.2 640.2,187.3" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="699.2,199.1 695.9,191.2 695.9,199.6 699.2,207.5" fill="rgb(31,137,54)" />
-<polygon points="712.1,197.2 699.2,199.1 699.2,207.5 712.1,205.5" fill="rgb(22,95,37)" />
-<polygon points="695.9,191.2 708.9,189.2 712.1,197.2 699.2,199.1" fill="rgb(55,173,80)" />
+<polygon points="699.2,199.1 695.9,191.2 695.9,199.6 699.2,207.5" fill="rgb(0,90,41)" />
+<polygon points="712.1,197.2 699.2,199.1 699.2,207.5 712.1,205.5" fill="rgb(0,62,29)" />
+<polygon points="695.9,191.2 708.9,189.2 712.1,197.2 699.2,199.1" fill="rgb(20,121,66)" />
 <polyline points="699.2,199.1 695.9,191.2 708.9,189.2" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="767.8,206.8 764.6,198.8 764.6,199.6 767.8,207.5" fill="rgb(18,22,28)" />
 <polygon points="780.7,204.8 767.8,206.8 767.8,207.5 780.7,205.6" fill="rgb(13,15,19)" />
@@ -254,9 +254,10 @@
 <polygon points="853.3,205.2 840.4,207.2 840.4,217.5 853.3,215.5" fill="rgb(22,95,37)" />
 <polygon points="837.2,199.3 850.1,197.3 853.3,205.2 840.4,207.2" fill="rgb(55,173,80)" />
 <polyline points="840.4,207.2 837.2,199.3 850.1,197.3" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="909.0,216.7 905.8,208.8 905.8,209.6 909.0,217.5" fill="rgb(18,22,28)" />
-<polygon points="922.0,214.8 909.0,216.7 909.0,217.5 922.0,215.6" fill="rgb(13,15,19)" />
-<polygon points="905.8,208.8 918.7,206.8 922.0,214.8 909.0,216.7" fill="rgb(41,45,52)" />
+<polygon points="909.0,202.2 905.8,194.2 905.8,209.6 909.0,217.5" fill="rgb(47,175,69)" />
+<polygon points="922.0,200.2 909.0,202.2 909.0,217.5 922.0,215.6" fill="rgb(33,120,47)" />
+<polygon points="905.8,194.2 918.7,192.2 922.0,200.2 909.0,202.2" fill="rgb(73,215,97)" />
+<polyline points="909.0,202.2 905.8,194.2 918.7,192.2" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="549.8,214.0 546.6,206.1 546.6,211.9 549.8,219.9" fill="rgb(12,56,34)" />
 <polygon points="562.7,212.1 549.8,214.0 549.8,219.9 562.7,217.9" fill="rgb(8,39,23)" />
 <polygon points="546.6,206.1 559.5,204.1 562.7,212.1 549.8,214.0" fill="rgb(33,83,58)" />
@@ -330,9 +331,9 @@
 <polygon points="638.6,226.6 635.4,218.6 635.4,219.4 638.6,227.4" fill="rgb(18,22,28)" />
 <polygon points="651.5,224.6 638.6,226.6 638.6,227.4 651.5,225.4" fill="rgb(13,15,19)" />
 <polygon points="635.4,218.6 648.3,216.6 651.5,224.6 638.6,226.6" fill="rgb(41,45,52)" />
-<polygon points="707.2,219.0 704.0,211.1 704.0,219.4 707.2,227.4" fill="rgb(31,137,54)" />
-<polygon points="720.1,217.0 707.2,219.0 707.2,227.4 720.1,225.4" fill="rgb(22,95,37)" />
-<polygon points="704.0,211.1 716.9,209.1 720.1,217.0 707.2,219.0" fill="rgb(55,173,80)" />
+<polygon points="707.2,219.0 704.0,211.1 704.0,219.4 707.2,227.4" fill="rgb(0,90,41)" />
+<polygon points="720.1,217.0 707.2,219.0 707.2,227.4 720.1,225.4" fill="rgb(0,62,29)" />
+<polygon points="704.0,211.1 716.9,209.1 720.1,217.0 707.2,219.0" fill="rgb(20,121,66)" />
 <polyline points="707.2,219.0 704.0,211.1 716.9,209.1" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="775.8,226.6 772.6,218.7 772.6,219.5 775.8,227.4" fill="rgb(18,22,28)" />
 <polygon points="788.8,224.7 775.8,226.6 775.8,227.4 788.8,225.4" fill="rgb(13,15,19)" />
@@ -405,16 +406,16 @@
 <polygon points="658.8,234.0 655.6,226.1 655.6,226.9 658.8,234.8" fill="rgb(18,22,28)" />
 <polygon points="671.7,232.1 658.8,234.0 658.8,234.8 671.7,232.8" fill="rgb(13,15,19)" />
 <polygon points="655.6,226.1 668.5,224.1 671.7,232.1 658.8,234.0" fill="rgb(41,45,52)" />
-<polygon points="727.4,226.5 724.2,218.5 724.2,226.9 727.4,234.9" fill="rgb(31,137,54)" />
-<polygon points="740.3,224.5 727.4,226.5 727.4,234.9 740.3,232.9" fill="rgb(22,95,37)" />
-<polygon points="724.2,218.5 737.1,216.5 740.3,224.5 727.4,226.5" fill="rgb(55,173,80)" />
+<polygon points="727.4,226.5 724.2,218.5 724.2,226.9 727.4,234.9" fill="rgb(0,90,41)" />
+<polygon points="740.3,224.5 727.4,226.5 727.4,234.9 740.3,232.9" fill="rgb(0,62,29)" />
+<polygon points="724.2,218.5 737.1,216.5 740.3,224.5 727.4,226.5" fill="rgb(20,121,66)" />
 <polyline points="727.4,226.5 724.2,218.5 737.1,216.5" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="796.0,234.1 792.8,226.1 792.8,226.9 796.0,234.9" fill="rgb(18,22,28)" />
 <polygon points="808.9,232.1 796.0,234.1 796.0,234.9 808.9,232.9" fill="rgb(13,15,19)" />
 <polygon points="792.8,226.1 805.7,224.2 808.9,232.1 796.0,234.1" fill="rgb(41,45,52)" />
-<polygon points="864.6,226.5 861.4,218.6 861.4,227.0 864.6,234.9" fill="rgb(31,137,54)" />
-<polygon points="877.5,224.5 864.6,226.5 864.6,234.9 877.5,232.9" fill="rgb(22,95,37)" />
-<polygon points="861.4,218.6 874.3,216.6 877.5,224.5 864.6,226.5" fill="rgb(55,173,80)" />
+<polygon points="864.6,226.5 861.4,218.6 861.4,227.0 864.6,234.9" fill="rgb(0,90,41)" />
+<polygon points="877.5,224.5 864.6,226.5 864.6,234.9 877.5,232.9" fill="rgb(0,62,29)" />
+<polygon points="861.4,218.6 874.3,216.6 877.5,224.5 864.6,226.5" fill="rgb(20,121,66)" />
 <polyline points="864.6,226.5 861.4,218.6 874.3,216.6" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="436.8,209.8 433.6,201.8 433.6,229.3 436.8,237.2" fill="rgb(47,175,69)" />
 <polygon points="449.7,207.8 436.8,209.8 436.8,237.2 449.7,235.2" fill="rgb(33,120,47)" />
@@ -520,9 +521,9 @@
 <polygon points="385.1,238.7 372.2,240.7 372.2,247.1 385.1,245.2" fill="rgb(0,62,29)" />
 <polygon points="369.0,232.7 381.9,230.7 385.1,238.7 372.2,240.7" fill="rgb(20,121,66)" />
 <polyline points="372.2,240.7 369.0,232.7 381.9,230.7" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="440.8,238.8 437.6,230.8 437.6,239.2 440.8,247.2" fill="rgb(31,137,54)" />
-<polygon points="453.7,236.8 440.8,238.8 440.8,247.2 453.7,245.2" fill="rgb(22,95,37)" />
-<polygon points="437.6,230.8 450.5,228.9 453.7,236.8 440.8,238.8" fill="rgb(55,173,80)" />
+<polygon points="440.8,238.8 437.6,230.8 437.6,239.2 440.8,247.2" fill="rgb(0,90,41)" />
+<polygon points="453.7,236.8 440.8,238.8 440.8,247.2 453.7,245.2" fill="rgb(0,62,29)" />
+<polygon points="437.6,230.8 450.5,228.9 453.7,236.8 440.8,238.8" fill="rgb(20,121,66)" />
 <polyline points="440.8,238.8 437.6,230.8 450.5,228.9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="509.4,242.6 506.2,234.7 506.2,239.2 509.4,247.2" fill="rgb(12,56,34)" />
 <polygon points="522.3,240.6 509.4,242.6 509.4,247.2 522.3,245.2" fill="rgb(8,39,23)" />
@@ -877,9 +878,9 @@
 <polygon points="502.1,275.4 489.2,277.4 489.2,282.0 502.1,280.0" fill="rgb(8,39,23)" />
 <polygon points="486.0,269.5 498.9,267.5 502.1,275.4 489.2,277.4" fill="rgb(33,83,58)" />
 <polyline points="489.2,277.4 486.0,269.5 498.9,267.5" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
-<polygon points="557.8,273.6 554.6,265.7 554.6,274.1 557.8,282.0" fill="rgb(31,137,54)" />
-<polygon points="570.7,271.6 557.8,273.6 557.8,282.0 570.7,280.0" fill="rgb(22,95,37)" />
-<polygon points="554.6,265.7 567.5,263.7 570.7,271.6 557.8,273.6" fill="rgb(55,173,80)" />
+<polygon points="557.8,273.6 554.6,265.7 554.6,274.1 557.8,282.0" fill="rgb(0,90,41)" />
+<polygon points="570.7,271.6 557.8,273.6 557.8,282.0 570.7,280.0" fill="rgb(0,62,29)" />
+<polygon points="554.6,265.7 567.5,263.7 570.7,271.6 557.8,273.6" fill="rgb(20,121,66)" />
 <polyline points="557.8,273.6 554.6,265.7 567.5,263.7" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" />
 <polygon points="130.0,283.5 126.8,275.6 126.8,276.4 130.0,284.3" fill="rgb(18,22,28)" />
 <polygon points="142.9,281.6 130.0,283.5 130.0,284.3 142.9,282.3" fill="rgb(13,15,19)" />
@@ -1298,18 +1299,18 @@
 <text x="739.9" y="265.7" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#8b949e" opacity="0.8">Oct</text>
 <text x="804.5" y="255.8" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#8b949e" opacity="0.8">Nov</text>
 <text x="885.2" y="243.4" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11" fill="#8b949e" opacity="0.8">Dec</text>
-<rect x="32" y="412" width="184" height="32" rx="16" fill="#161b22" stroke="#30363d" />
+<rect x="32" y="412" width="191" height="32" rx="16" fill="#161b22" stroke="#30363d" />
 <circle cx="48" cy="428.0" r="10" fill="rgba(255,255,255,0.08)" />
 <g transform="translate(42.5,422.5) scale(0.04297)"><path d="M173.79 51.48a221.3 221.3 0 0 0-41.67-34.34a8 8 0 0 0-8.24 0a221.3 221.3 0 0 0-41.67 34.34C54.59 80.48 40 112.47 40 144a88 88 0 0 0 176 0c0-31.53-14.59-63.52-42.21-92.52M96 184c0-27.67 22.53-47.28 32-54.3c9.48 7 32 26.63 32 54.3a32 32 0 0 1-64 0" fill="#ff9f0a" /></g>
-<text x="64" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Current streak <tspan font-weight="600" fill="#e6edf3">0 days</tspan></text>
-<rect x="226" y="412" width="191" height="32" rx="16" fill="#161b22" stroke="#30363d" />
-<circle cx="242" cy="428.0" r="10" fill="rgba(255,255,255,0.08)" />
-<g transform="translate(236.5,422.5) scale(0.04297)"><path d="M232 64h-24V48a8 8 0 0 0-8-8H56a8 8 0 0 0-8 8v16H24A16 16 0 0 0 8 80v16a40 40 0 0 0 40 40h3.65A80.13 80.13 0 0 0 120 191.61V216H96a8 8 0 0 0 0 16h64a8 8 0 0 0 0-16h-24v-24.42c31.94-3.23 58.44-25.64 68.08-55.58H208a40 40 0 0 0 40-40V80a16 16 0 0 0-16-16M48 120a24 24 0 0 1-24-24V80h24v32q0 4 .39 8Zm184-24a24 24 0 0 1-24 24h-.5a82 82 0 0 0 .5-8.9V80h24Z" fill="#ffcc00" /></g>
-<text x="258" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Longest streak <tspan font-weight="600" fill="#e6edf3">19 days</tspan></text>
-<rect x="427" y="412" width="206" height="32" rx="16" fill="#161b22" stroke="#30363d" />
-<circle cx="443" cy="428.0" r="10" fill="rgba(255,255,255,0.08)" />
-<g transform="translate(437.5,422.5) scale(0.04297)"><path d="M240 128a15.79 15.79 0 0 1-10.5 15l-63.44 23.07L143 229.5a16 16 0 0 1-30 0l-23.06-63.44L26.5 143a16 16 0 0 1 0-30l63.44-23.06L113 26.5a16 16 0 0 1 30 0l23.07 63.44L229.5 113a15.79 15.79 0 0 1 10.5 15" fill="#30d158" /></g>
-<text x="459" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Busiest day <tspan font-weight="600" fill="#e6edf3">95 on Sep 21</tspan></text>
+<text x="64" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Current streak <tspan font-weight="600" fill="#e6edf3">17 days</tspan></text>
+<rect x="233" y="412" width="191" height="32" rx="16" fill="#161b22" stroke="#30363d" />
+<circle cx="249" cy="428.0" r="10" fill="rgba(255,255,255,0.08)" />
+<g transform="translate(243.5,422.5) scale(0.04297)"><path d="M232 64h-24V48a8 8 0 0 0-8-8H56a8 8 0 0 0-8 8v16H24A16 16 0 0 0 8 80v16a40 40 0 0 0 40 40h3.65A80.13 80.13 0 0 0 120 191.61V216H96a8 8 0 0 0 0 16h64a8 8 0 0 0 0-16h-24v-24.42c31.94-3.23 58.44-25.64 68.08-55.58H208a40 40 0 0 0 40-40V80a16 16 0 0 0-16-16M48 120a24 24 0 0 1-24-24V80h24v32q0 4 .39 8Zm184-24a24 24 0 0 1-24 24h-.5a82 82 0 0 0 .5-8.9V80h24Z" fill="#ffcc00" /></g>
+<text x="265" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Longest streak <tspan font-weight="600" fill="#e6edf3">19 days</tspan></text>
+<rect x="434" y="412" width="206" height="32" rx="16" fill="#161b22" stroke="#30363d" />
+<circle cx="450" cy="428.0" r="10" fill="rgba(255,255,255,0.08)" />
+<g transform="translate(444.5,422.5) scale(0.04297)"><path d="M240 128a15.79 15.79 0 0 1-10.5 15l-63.44 23.07L143 229.5a16 16 0 0 1-30 0l-23.06-63.44L26.5 143a16 16 0 0 1 0-30l63.44-23.06L113 26.5a16 16 0 0 1 30 0l23.07 63.44L229.5 113a15.79 15.79 0 0 1 10.5 15" fill="#30d158" /></g>
+<text x="466" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="12" fill="#8b949e">Busiest day <tspan font-weight="600" fill="#e6edf3">95 on Sep 21</tspan></text>
 <text x="800" y="432.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif" font-size="11.5" fill="#8b949e">Less</text>
 <rect x="832" y="422.5" width="11" height="11" rx="3" fill="#161b22" />
 <rect x="846" y="422.5" width="11" height="11" rx="3" fill="#0e4429" />
